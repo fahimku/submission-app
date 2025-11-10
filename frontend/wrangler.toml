@@ -1,0 +1,13 @@
+# Cloudflare Pages configuration (optional)
+# This file is not required for dashboard deployment
+# but useful for Wrangler CLI deployment
+
+name = "submission-form"
+compatibility_date = "2024-01-01"
+
+# Pages configuration
+pages_build_output_dir = "dist"
+
+[env.production]
+# Add any production-specific configuration here
+
