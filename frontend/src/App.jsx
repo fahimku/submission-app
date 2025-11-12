@@ -10,7 +10,7 @@ function App() {
   const [isLoading, setIsLoading] = useState(false)
 
   // Update this URL to your PythonAnywhere API endpoint after deployment
-  const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:5000/api/submit'
+  const API_URL = import.meta.env.VITE_API_URL || 'https://fahimku.pythonanywhere.com/api/submit' ||'http://localhost:5000/api/submit'
 
   const handleChange = (e) => {
     const { name, value } = e.target
